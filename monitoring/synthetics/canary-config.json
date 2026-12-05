@@ -1,0 +1,17 @@
+{
+  "Name": "mcq-exam-workflow",
+  "RuntimeVersion": "syn-nodejs-5.5",
+  "Schedule": {
+    "Expression": "rate(1 minute)",
+    "DurationInSeconds": 0
+  },
+  "RunConfig": {
+    "TimeoutInSeconds": 60,
+    "MemoryInMB": 1500,
+    "ActiveTracing": false
+  },
+  "SuccessRetentionPeriodInDays": 7,
+  "FailureRetentionPeriodInDays": 7,
+  "ArtifactS3Location": "YOUR_S3_BUCKET_NAME/canary/",
+  "Handler": "canary.handler"
+}

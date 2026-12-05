@@ -1,0 +1,339 @@
+{
+ "test_id": "normal-t3-10vu-20261204T181551Z",
+ "workload_start_utc": "2026-12-04T18:15:54Z",
+ "workload_end_utc": "2026-12-04T18:25:55Z",
+ "collected_utc": "2026-12-04T18:30:58Z",
+ "settled": true,
+ "minutes": [
+  {
+   "minute_utc": "2026-12-04T18:15:00Z",
+   "full_minute": 0,
+   "cpu_utilization_pct": 0.9912371305767502,
+   "mem_used_pct": 27.19670407449381,
+   "http_requests": 92.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 57.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:16:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 18.649689171847136,
+   "mem_used_pct": 26.914815708832638,
+   "http_requests": 1080.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 52.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:17:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 32.65724475850804,
+   "mem_used_pct": 26.492801413942225,
+   "http_requests": 1087.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 85.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:18:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 29.633153080980037,
+   "mem_used_pct": 26.63435928697381,
+   "http_requests": 1074.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 60.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:19:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 34.86843200239669,
+   "mem_used_pct": 26.603061086722608,
+   "http_requests": 1064.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 51.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:20:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 31.544161826557183,
+   "mem_used_pct": 26.605106720725953,
+   "http_requests": 1062.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 63.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:21:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 35.32301032301032,
+   "mem_used_pct": 26.489732962937204,
+   "http_requests": 1066.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 51.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:22:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 34.55064146410637,
+   "mem_used_pct": 26.938954190072128,
+   "http_requests": 1072.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 96.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:23:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 33.86696430058805,
+   "mem_used_pct": 26.746255466956875,
+   "http_requests": 1090.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 486.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:24:00Z",
+   "full_minute": 1,
+   "cpu_utilization_pct": 33.22439178936486,
+   "mem_used_pct": 26.618403341747708,
+   "http_requests": 1058.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 87.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T18:25:00Z",
+   "full_minute": 0,
+   "cpu_utilization_pct": 33.66689422068299,
+   "mem_used_pct": 26.559079955650656,
+   "http_requests": 959.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 85.0,
+   "synthetic_success_pct": 100.0
+  }
+ ],
+ "completeness": {
+  "cpu_utilization_pct": {
+   "present": 11,
+   "expected": 11
+  },
+  "mem_used_pct": {
+   "present": 11,
+   "expected": 11
+  },
+  "http_requests": {
+   "present": 11,
+   "expected": 11
+  },
+  "http_5xx": {
+   "present": 11,
+   "expected": 11
+  },
+  "http_5xx_rate_pct": {
+   "present": 11,
+   "expected": 11
+  },
+  "synthetic_duration_ms": {
+   "present": 11,
+   "expected": 11
+  },
+  "synthetic_success_pct": {
+   "present": 11,
+   "expected": 11
+  }
+ },
+ "credit_periods": [
+  {
+   "period_start_utc": "2026-12-04T18:05:00Z",
+   "overlaps_workload": 0,
+   "credit_balance_min": 122.33066245,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T18:10:00Z",
+   "overlaps_workload": 0,
+   "credit_balance_min": 119.67370135,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T18:15:00Z",
+   "overlaps_workload": 1,
+   "credit_balance_min": 121.56873158333333,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T18:20:00Z",
+   "overlaps_workload": 1,
+   "credit_balance_min": 120.51140456666667,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T18:25:00Z",
+   "overlaps_workload": 1,
+   "credit_balance_min": 119.08793625,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T18:30:00Z",
+   "overlaps_workload": 0,
+   "credit_balance_min": 120.77787981666667,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  }
+ ],
+ "raw": {
+  "one_minute": {
+   "cpu": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 0.9912371305767502,
+     "2026-12-04T18:16:00Z": 18.649689171847136,
+     "2026-12-04T18:17:00Z": 32.65724475850804,
+     "2026-12-04T18:18:00Z": 29.633153080980037,
+     "2026-12-04T18:19:00Z": 34.86843200239669,
+     "2026-12-04T18:20:00Z": 31.544161826557183,
+     "2026-12-04T18:21:00Z": 35.32301032301032,
+     "2026-12-04T18:22:00Z": 34.55064146410637,
+     "2026-12-04T18:23:00Z": 33.86696430058805,
+     "2026-12-04T18:24:00Z": 33.22439178936486,
+     "2026-12-04T18:25:00Z": 33.66689422068299
+    }
+   },
+   "mem": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 27.19670407449381,
+     "2026-12-04T18:16:00Z": 26.914815708832638,
+     "2026-12-04T18:17:00Z": 26.492801413942225,
+     "2026-12-04T18:18:00Z": 26.63435928697381,
+     "2026-12-04T18:19:00Z": 26.603061086722608,
+     "2026-12-04T18:20:00Z": 26.605106720725953,
+     "2026-12-04T18:21:00Z": 26.489732962937204,
+     "2026-12-04T18:22:00Z": 26.938954190072128,
+     "2026-12-04T18:23:00Z": 26.746255466956875,
+     "2026-12-04T18:24:00Z": 26.618403341747708,
+     "2026-12-04T18:25:00Z": 26.559079955650656
+    }
+   },
+   "err5xx": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 0.0,
+     "2026-12-04T18:16:00Z": 0.0,
+     "2026-12-04T18:17:00Z": 0.0,
+     "2026-12-04T18:18:00Z": 0.0,
+     "2026-12-04T18:19:00Z": 0.0,
+     "2026-12-04T18:20:00Z": 0.0,
+     "2026-12-04T18:21:00Z": 0.0,
+     "2026-12-04T18:22:00Z": 0.0,
+     "2026-12-04T18:23:00Z": 0.0,
+     "2026-12-04T18:24:00Z": 0.0,
+     "2026-12-04T18:25:00Z": 0.0
+    }
+   },
+   "req": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 92.0,
+     "2026-12-04T18:16:00Z": 1080.0,
+     "2026-12-04T18:17:00Z": 1087.0,
+     "2026-12-04T18:18:00Z": 1074.0,
+     "2026-12-04T18:19:00Z": 1064.0,
+     "2026-12-04T18:20:00Z": 1062.0,
+     "2026-12-04T18:21:00Z": 1066.0,
+     "2026-12-04T18:22:00Z": 1072.0,
+     "2026-12-04T18:23:00Z": 1090.0,
+     "2026-12-04T18:24:00Z": 1058.0,
+     "2026-12-04T18:25:00Z": 959.0
+    }
+   },
+   "syn_dur": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 57.0,
+     "2026-12-04T18:16:00Z": 52.0,
+     "2026-12-04T18:17:00Z": 85.0,
+     "2026-12-04T18:18:00Z": 60.0,
+     "2026-12-04T18:19:00Z": 51.0,
+     "2026-12-04T18:20:00Z": 63.0,
+     "2026-12-04T18:21:00Z": 51.0,
+     "2026-12-04T18:22:00Z": 96.0,
+     "2026-12-04T18:23:00Z": 486.0,
+     "2026-12-04T18:24:00Z": 87.0,
+     "2026-12-04T18:25:00Z": 85.0
+    }
+   },
+   "syn_ok": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:15:00Z": 100.0,
+     "2026-12-04T18:16:00Z": 100.0,
+     "2026-12-04T18:17:00Z": 100.0,
+     "2026-12-04T18:18:00Z": 100.0,
+     "2026-12-04T18:19:00Z": 100.0,
+     "2026-12-04T18:20:00Z": 100.0,
+     "2026-12-04T18:21:00Z": 100.0,
+     "2026-12-04T18:22:00Z": 100.0,
+     "2026-12-04T18:23:00Z": 100.0,
+     "2026-12-04T18:24:00Z": 100.0,
+     "2026-12-04T18:25:00Z": 100.0
+    }
+   }
+  },
+  "credits": {
+   "credit_balance": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:05:00Z": 122.33066245,
+     "2026-12-04T18:10:00Z": 119.67370135,
+     "2026-12-04T18:15:00Z": 121.56873158333333,
+     "2026-12-04T18:20:00Z": 120.51140456666667,
+     "2026-12-04T18:25:00Z": 119.08793625,
+     "2026-12-04T18:30:00Z": 120.77787981666667
+    }
+   },
+   "credit_surplus": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:05:00Z": 0.0,
+     "2026-12-04T18:10:00Z": 0.0,
+     "2026-12-04T18:15:00Z": 0.0,
+     "2026-12-04T18:20:00Z": 0.0,
+     "2026-12-04T18:25:00Z": 0.0,
+     "2026-12-04T18:30:00Z": 0.0
+    }
+   },
+   "credit_surplus_charged": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T18:05:00Z": 0.0,
+     "2026-12-04T18:10:00Z": 0.0,
+     "2026-12-04T18:15:00Z": 0.0,
+     "2026-12-04T18:20:00Z": 0.0,
+     "2026-12-04T18:25:00Z": 0.0,
+     "2026-12-04T18:30:00Z": 0.0
+    }
+   }
+  }
+ }
+}

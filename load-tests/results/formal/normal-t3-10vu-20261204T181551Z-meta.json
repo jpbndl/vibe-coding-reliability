@@ -1,0 +1,17 @@
+{
+ "test_id": "normal-t3-10vu-20261204T181551Z",
+ "condition": "normal",
+ "trial": 3,
+ "vus": 10,
+ "duration": "10m",
+ "think_time": 1,
+ "target_url": "http://YOUR_EC2_PUBLIC_IP",
+ "canary_state_before": "RUNNING",
+ "k6_exit_code": 0,
+ "workload_start_utc": "2026-12-04T18:15:54Z",
+ "workload_end_utc": "2026-12-04T18:25:55Z",
+ "workload_seconds": 601,
+ "http_requests_in_csv": 10682,
+ "k6_process_start_utc": "2026-12-04T18:15:53Z",
+ "k6_process_exit_utc": "2026-12-04T18:25:57Z"
+}

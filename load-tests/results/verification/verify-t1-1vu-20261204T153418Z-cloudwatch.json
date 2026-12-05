@@ -1,0 +1,166 @@
+{
+ "test_id": "verify-t1-1vu-20261204T153418Z",
+ "workload_start_utc": "2026-12-04T15:34:27Z",
+ "workload_end_utc": "2026-12-04T15:35:08Z",
+ "collected_utc": "2026-12-04T15:40:11Z",
+ "settled": true,
+ "minutes": [
+  {
+   "minute_utc": "2026-12-04T15:34:00Z",
+   "full_minute": 0,
+   "cpu_utilization_pct": 1.000383480334128,
+   "mem_used_pct": 21.755522188992035,
+   "http_requests": 60.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 56.0,
+   "synthetic_success_pct": 100.0
+  },
+  {
+   "minute_utc": "2026-12-04T15:35:00Z",
+   "full_minute": 0,
+   "cpu_utilization_pct": 2.425727718315495,
+   "mem_used_pct": 21.432107453062926,
+   "http_requests": 20.0,
+   "http_5xx": 0.0,
+   "http_5xx_rate_pct": 0.0,
+   "synthetic_duration_ms": 55.0,
+   "synthetic_success_pct": 100.0
+  }
+ ],
+ "completeness": {
+  "cpu_utilization_pct": {
+   "present": 2,
+   "expected": 2
+  },
+  "mem_used_pct": {
+   "present": 2,
+   "expected": 2
+  },
+  "http_requests": {
+   "present": 2,
+   "expected": 2
+  },
+  "http_5xx": {
+   "present": 2,
+   "expected": 2
+  },
+  "http_5xx_rate_pct": {
+   "present": 2,
+   "expected": 2
+  },
+  "synthetic_duration_ms": {
+   "present": 2,
+   "expected": 2
+  },
+  "synthetic_success_pct": {
+   "present": 2,
+   "expected": 2
+  }
+ },
+ "credit_periods": [
+  {
+   "period_start_utc": "2026-12-04T15:20:00Z",
+   "overlaps_workload": 0,
+   "credit_balance_min": 134.45196325,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T15:25:00Z",
+   "overlaps_workload": 0,
+   "credit_balance_min": 136.36135795,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T15:30:00Z",
+   "overlaps_workload": 1,
+   "credit_balance_min": 138.26499745,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  },
+  {
+   "period_start_utc": "2026-12-04T15:35:00Z",
+   "overlaps_workload": 1,
+   "credit_balance_min": 140.12547563333334,
+   "surplus_balance_max": 0.0,
+   "surplus_charged_sum": 0.0
+  }
+ ],
+ "raw": {
+  "one_minute": {
+   "cpu": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 1.000383480334128,
+     "2026-12-04T15:35:00Z": 2.425727718315495
+    }
+   },
+   "mem": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 21.755522188992035,
+     "2026-12-04T15:35:00Z": 21.432107453062926
+    }
+   },
+   "err5xx": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 0.0,
+     "2026-12-04T15:35:00Z": 0.0
+    }
+   },
+   "req": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 60.0,
+     "2026-12-04T15:35:00Z": 20.0
+    }
+   },
+   "syn_dur": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 56.0,
+     "2026-12-04T15:35:00Z": 55.0
+    }
+   },
+   "syn_ok": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:34:00Z": 100.0,
+     "2026-12-04T15:35:00Z": 100.0
+    }
+   }
+  },
+  "credits": {
+   "credit_balance": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:20:00Z": 134.45196325,
+     "2026-12-04T15:25:00Z": 136.36135795,
+     "2026-12-04T15:30:00Z": 138.26499745,
+     "2026-12-04T15:35:00Z": 140.12547563333334
+    }
+   },
+   "credit_surplus": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:20:00Z": 0.0,
+     "2026-12-04T15:25:00Z": 0.0,
+     "2026-12-04T15:30:00Z": 0.0,
+     "2026-12-04T15:35:00Z": 0.0
+    }
+   },
+   "credit_surplus_charged": {
+    "status": "Complete",
+    "points": {
+     "2026-12-04T15:20:00Z": 0.0,
+     "2026-12-04T15:25:00Z": 0.0,
+     "2026-12-04T15:30:00Z": 0.0,
+     "2026-12-04T15:35:00Z": 0.0
+    }
+   }
+  }
+ }
+}

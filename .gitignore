@@ -1,0 +1,36 @@
+# Secrets and local configuration (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+.aws/
+.ssh/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Decompressed evidence. Raw metrics are published gzip-compressed (*-metrics.csv.gz);
+# decompressed copies made for re-analysis are large and must not be committed.
+load-tests/results/**/*-metrics.csv
+load-tests/results/*-metrics.csv
+
+# Canary build output
+*.zip
+
+# Local publication workspace
+.publish-work/
+
+# Note: node_modules is NOT ignored globally. The Synthetics canary must live in
+# monitoring/canary/nodejs/node_modules/. The application ignores its own node_modules
+# in mcq-exam-app/.gitignore.

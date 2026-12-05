@@ -1,0 +1,8 @@
+{
+  "AttachedPolicies": [
+    {
+      "PolicyName": "CloudWatchAgentServerPolicy",
+      "PolicyArn": "arn:aws:iam::aws:policy/CloudWatchAgentServerPolicy"
+    }
+  ]
+}

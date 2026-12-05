@@ -1,0 +1,201 @@
+{
+    "metrics": {
+        "http_req_receiving": {
+            "avg": 5.396086062861868,
+            "min": 0.009,
+            "med": 4.848000000000001,
+            "p(90)": 9.803,
+            "p(95)": 11.302199999999996,
+            "p(99)": 96.14508,
+            "max": 265.809
+        },
+        "vus_max": {
+            "value": 25,
+            "min": 25,
+            "max": 25
+        },
+        "http_req_tls_handshaking": {
+            "min": 0,
+            "med": 0,
+            "p(90)": 0,
+            "p(95)": 0,
+            "p(99)": 0,
+            "max": 0,
+            "avg": 0
+        },
+        "data_sent": {
+            "count": 14338740,
+            "rate": 23829.516397079442
+        },
+        "iteration_duration": {
+            "avg": 1242.530906600581,
+            "min": 1059.652125,
+            "med": 1205.2340414999999,
+            "p(90)": 1356.6312252999999,
+            "p(95)": 1487.4661335499998,
+            "p(99)": 2180.8849948800002,
+            "max": 3474.664833
+        },
+        "http_req_blocked": {
+            "max": 118.981,
+            "avg": 0.15109598842018857,
+            "min": 0,
+            "med": 0.003,
+            "p(90)": 0.007,
+            "p(95)": 0.01,
+            "p(99)": 7.256919999999989
+        },
+        "http_req_failed": {
+            "passes": 0,
+            "fails": 24180,
+            "value": 0
+        },
+        "transactions_completed": {
+            "count": 12090,
+            "rate": 20.092340975615045
+        },
+        "http_reqs": {
+            "rate": 40.18468195123009,
+            "count": 24180
+        },
+        "http_req_duration{expected_response:true}": {
+            "min": 23.765,
+            "med": 95.587,
+            "p(90)": 192.23850000000002,
+            "p(95)": 238.17134999999996,
+            "p(99)": 784.5656799999999,
+            "max": 2391.315,
+            "avg": 119.8108483457403
+        },
+        "transaction_success": {
+            "passes": 12090,
+            "fails": 0,
+            "value": 1
+        },
+        "http_5xx_rate": {
+            "passes": 0,
+            "fails": 24180,
+            "value": 0
+        },
+        "transaction_duration": {
+            "avg": 240.20612076095946,
+            "min": 58,
+            "med": 203,
+            "p(90)": 353,
+            "p(95)": 485.54999999999944,
+            "p(99)": 1179.11,
+            "max": 2472
+        },
+        "iterations": {
+            "count": 12090,
+            "rate": 20.092340975615045
+        },
+        "data_received": {
+            "count": 399518325,
+            "rate": 663958.5121510825
+        },
+        "http_req_duration": {
+            "max": 2391.315,
+            "avg": 119.8108483457403,
+            "min": 23.765,
+            "med": 95.587,
+            "p(90)": 192.23850000000002,
+            "p(95)": 238.17134999999996,
+            "p(99)": 784.5656799999999
+        },
+        "http_req_sending": {
+            "avg": 0.024064392059551746,
+            "min": 0.002,
+            "med": 0.014,
+            "p(90)": 0.031,
+            "p(95)": 0.04,
+            "p(99)": 0.09220999999999978,
+            "max": 20.885
+        },
+        "checks": {
+            "passes": 84630,
+            "fails": 0,
+            "value": 1
+        },
+        "http_req_waiting": {
+            "avg": 114.3906978908189,
+            "min": 23.675,
+            "med": 90.50800000000001,
+            "p(90)": 185.64460000000008,
+            "p(95)": 230.91089999999997,
+            "p(99)": 775.2818899999993,
+            "max": 2384.27
+        },
+        "vus": {
+            "value": 8,
+            "min": 8,
+            "max": 25
+        },
+        "http_req_connecting": {
+            "p(95)": 0,
+            "p(99)": 7.015549999999945,
+            "max": 118.941,
+            "avg": 0.1433376344086021,
+            "min": 0,
+            "med": 0,
+            "p(90)": 0
+        }
+    },
+    "root_group": {
+        "checks": {
+            "GET /exam status 200": {
+                "name": "GET /exam status 200",
+                "path": "::GET /exam status 200",
+                "id": "a1a8181c7a584724989c48ea6c580443",
+                "passes": 12090,
+                "fails": 0
+            },
+            "session cookie set": {
+                "fails": 0,
+                "name": "session cookie set",
+                "path": "::session cookie set",
+                "id": "3bc82416fdecaadf653e8946a10c8552",
+                "passes": 12090
+            },
+            "CSRF token present": {
+                "id": "3fcb5e505277c167d299d7a084041db7",
+                "passes": 12090,
+                "fails": 0,
+                "name": "CSRF token present",
+                "path": "::CSRF token present"
+            },
+            "10 questions": {
+                "name": "10 questions",
+                "path": "::10 questions",
+                "id": "556d7506fc06f5ee649affc37242f52a",
+                "passes": 12090,
+                "fails": 0
+            },
+            "4 options per question": {
+                "id": "9a42c52a468024fb7f99990481d0c04f",
+                "passes": 12090,
+                "fails": 0,
+                "name": "4 options per question",
+                "path": "::4 options per question"
+            },
+            "POST /exam/submit status 200": {
+                "name": "POST /exam/submit status 200",
+                "path": "::POST /exam/submit status 200",
+                "id": "f30682c1370a976fed805cdd42a52a4c",
+                "passes": 12090,
+                "fails": 0
+            },
+            "score is exactly \"10 out of 10\"": {
+                "passes": 12090,
+                "fails": 0,
+                "name": "score is exactly \"10 out of 10\"",
+                "path": "::score is exactly \"10 out of 10\"",
+                "id": "67805401b46c26cb75770b8ea59a29ae"
+            }
+        },
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {}
+    }
+}

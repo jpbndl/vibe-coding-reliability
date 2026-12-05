@@ -1,0 +1,17 @@
+{
+  "Rules": [
+    {
+      "Expiration": {
+        "Days": 7
+      },
+      "ID": "expire-canary-artifacts-7d",
+      "Filter": {
+        "Prefix": ""
+      },
+      "Status": "Enabled",
+      "AbortIncompleteMultipartUpload": {
+        "DaysAfterInitiation": 1
+      }
+    }
+  ]
+}

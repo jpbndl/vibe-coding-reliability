@@ -1,0 +1,13 @@
+{
+ "test_id": "prelim-25vu",
+ "vus": 25,
+ "duration": "3m",
+ "think_time": 1,
+ "k6_exit_code": 0,
+ "workload_start_utc": "2026-12-04T15:05:56Z",
+ "workload_end_utc": "2026-12-04T15:08:57Z",
+ "workload_seconds": 181,
+ "http_requests_in_csv": 6944,
+ "k6_process_start_utc": "2026-12-04T15:05:56Z",
+ "k6_process_exit_utc": "2026-12-04T15:08:57Z"
+}

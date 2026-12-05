@@ -1,0 +1,6 @@
+[
+  {
+    "logGroupName": "/vibe-coding-reliability/apache-access",
+    "retentionInDays": 7
+  }
+]

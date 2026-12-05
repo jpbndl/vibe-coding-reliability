@@ -1,0 +1,29 @@
+[
+  {
+    "logGroupName": "/vibe-coding-reliability/apache-access",
+    "filterName": "Http5xxCount",
+    "filterPattern": "[ts, method, path, status=5*, duration]",
+    "metricTransformations": [
+      {
+        "metricName": "Http5xxCount",
+        "metricNamespace": "VibeCodingReliability",
+        "metricValue": "1",
+        "defaultValue": 0.0,
+        "unit": "Count"
+      }
+    ]
+  },
+  {
+    "logGroupName": "/vibe-coding-reliability/apache-access",
+    "filterName": "HttpRequestCount",
+    "filterPattern": "[ts, method, path, status, duration]",
+    "metricTransformations": [
+      {
+        "metricName": "HttpRequestCount",
+        "metricNamespace": "VibeCodingReliability",
+        "metricValue": "1",
+        "unit": "Count"
+      }
+    ]
+  }
+]

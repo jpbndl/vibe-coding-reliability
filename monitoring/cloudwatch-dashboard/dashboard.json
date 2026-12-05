@@ -1,0 +1,183 @@
+{
+  "widgets": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 2,
+      "properties": {
+        "markdown": "## Vibe Coding Reliability: MCQ Exam App\nInstance `YOUR_EC2_INSTANCE_ID` (t3.small, ap-southeast-1). Canary `mcq-exam-workflow` runs every 1 minute: GET /exam, CSRF + session, POST /exam/submit, expects exactly **10 out of 10**."
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 2,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "1. CPU utilization (%)",
+        "region": "ap-southeast-1",
+        "view": "timeSeries",
+        "stat": "Average",
+        "period": 60,
+        "metrics": [
+          [
+            "AWS/EC2",
+            "CPUUtilization",
+            "InstanceId",
+            "YOUR_EC2_INSTANCE_ID",
+            {
+              "label": "CPU %"
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "x": 8,
+      "y": 2,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "2. Memory utilization (%)",
+        "region": "ap-southeast-1",
+        "view": "timeSeries",
+        "stat": "Average",
+        "period": 60,
+        "metrics": [
+          [
+            "CWAgent",
+            "mem_used_percent",
+            "InstanceId",
+            "YOUR_EC2_INSTANCE_ID",
+            {
+              "label": "Memory used %"
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "x": 16,
+      "y": 2,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "3. Application error rate (% HTTP 5xx)",
+        "region": "ap-southeast-1",
+        "view": "timeSeries",
+        "period": 60,
+        "metrics": [
+          [
+            {
+              "expression": "IF(FILL(m_req, 0) > 0, 100 * FILL(m_err, 0) / FILL(m_req, 0), 0)",
+              "id": "e_rate",
+              "label": "Error rate %"
+            }
+          ],
+          [
+            "VibeCodingReliability",
+            "Http5xxCount",
+            {
+              "id": "m_err",
+              "stat": "Sum",
+              "visible": false
+            }
+          ],
+          [
+            "VibeCodingReliability",
+            "HttpRequestCount",
+            {
+              "id": "m_req",
+              "stat": "Sum",
+              "visible": false
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 8,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "4. Synthetic transaction response time (ms)",
+        "region": "ap-southeast-1",
+        "view": "timeSeries",
+        "stat": "Average",
+        "period": 60,
+        "metrics": [
+          [
+            "CloudWatchSynthetics",
+            "Duration",
+            "CanaryName",
+            "mcq-exam-workflow",
+            {
+              "label": "Workflow duration (ms)"
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 8,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "5. Synthetic transaction success rate (%)",
+        "region": "ap-southeast-1",
+        "view": "timeSeries",
+        "stat": "Average",
+        "period": 60,
+        "metrics": [
+          [
+            "CloudWatchSynthetics",
+            "SuccessPercent",
+            "CanaryName",
+            "mcq-exam-workflow",
+            {
+              "label": "Success %"
+            }
+          ]
+        ],
+        "yAxis": {
+          "left": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    }
+  ]
+}

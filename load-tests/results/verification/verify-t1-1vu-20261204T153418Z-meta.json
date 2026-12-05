@@ -1,0 +1,17 @@
+{
+ "test_id": "verify-t1-1vu-20261204T153418Z",
+ "condition": "verify",
+ "trial": 1,
+ "vus": 1,
+ "duration": "40s",
+ "think_time": 1,
+ "target_url": "http://YOUR_EC2_PUBLIC_IP",
+ "canary_state_before": "RUNNING",
+ "k6_exit_code": 0,
+ "workload_start_utc": "2026-12-04T15:34:27Z",
+ "workload_end_utc": "2026-12-04T15:35:08Z",
+ "workload_seconds": 41,
+ "http_requests_in_csv": 76,
+ "k6_process_start_utc": "2026-12-04T15:34:27Z",
+ "k6_process_exit_utc": "2026-12-04T15:35:11Z"
+}
