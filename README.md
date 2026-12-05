@@ -56,7 +56,7 @@ The application scope is fixed to three functions: retrieve predefined questions
 | Storage | 20 GiB gp3 |
 | PHP-FPM | Package defaults: `pm = dynamic`, `pm.max_children = 50` |
 | PostgreSQL | Package defaults: `max_connections = 100`, `listen_addresses = localhost` |
-| Load generator | Apple M1 laptop (8 cores, 8 GB RAM), k6 v2.4.0, over the public internet to Singapore |
+| Load generator | Apple M1 laptop (8 cores, 8 GB RAM), k6 v2.4.0 |
 | Canary | `rate(1 minute)`, 60 s timeout, 20 s request timeout |
 
 Details are in [`deploy/README.md`](deploy/README.md).
